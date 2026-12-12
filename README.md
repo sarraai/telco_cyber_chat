@@ -123,7 +123,7 @@ This iterative process aims to make the assistant's context more structured, reu
 
 ### 🖼️ Agentic Context Engineering Diagram
 
-![Agentic Context Engineering Workflow](docs/images/agentic-context-engineering.webp)
+![Agentic Context Engineering](docs/images/agentic-context-engineering.webp)
 
 ## 🛠️ Technology Stack
 
