@@ -11,7 +11,9 @@ By combining **Data Engineering, Automated Data Ingestion, Retrieval-Augmented G
 Going beyond traditional RAG, the chatbot incorporates **Agentic Context Engineering (ACE)** to support iterative context refinement and more structured information processing.
 
 ---
-DEMO  : https://drive.google.com/file/d/1ptNzcHwFv3UyKZ1GuXe6Go_dIOI9RWMu/view?usp=drive_link
+
+🎥 [Watch the Project Demo](https://drive.google.com/file/d/1ptNzcHwFv3UyKZ1GuXe6Go_dIOI9RWMu/view)
+
 ## ✨ Key Features
 
 - **Autonomous Data Ingestion:** Two specialized AI agents automate daily web scraping and PDF document processing.
